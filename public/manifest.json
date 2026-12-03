@@ -1,0 +1,15 @@
+{
+  "name": "Мой ИИ Ассистент",
+  "short_name": "Ассистент",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
